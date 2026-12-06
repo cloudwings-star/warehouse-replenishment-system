@@ -1,0 +1,6 @@
+sku,supplier_id,current_quantity,target_quantity,max_daily_consumption,max_delay_days
+SKU-1001,1,18,140,50.0,14
+SKU-1002,2,7,45,20.0,14
+SKU-1003,3,9,70,30.0,14
+SKU-1004,4,60,320,80.0,14
+SKU-1005,1,12,30,10.0,14
